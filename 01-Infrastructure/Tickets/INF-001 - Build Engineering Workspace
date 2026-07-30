@@ -1,0 +1,172 @@
+# INF-001 - Build Engineering Workspace
+
+---
+
+## Ticket Information
+
+| Field | Value |
+|-------|-------|
+| Ticket ID | INF-001 |
+| Module | Infrastructure |
+| Priority | High |
+| Story Points | 3 |
+| Status | ✅ Completed |
+| Start Date | 30-07-2026 |
+| End Date | 30-07-2026 |
+
+---
+
+# 1. Business Requirement
+
+## Customer
+
+Gopi Catering & Event Management
+
+## Requirement
+
+Create a standardized engineering workspace that will be used for all future Platform Engineering activities.
+
+---
+
+# 2. Business Problem
+
+If every engineer stores projects in different locations and uses different folder structures:
+
+- Documentation becomes difficult to find.
+- Collaboration becomes difficult.
+- Troubleshooting takes longer.
+- Project maintenance becomes complicated.
+
+---
+
+# 3. Objective
+
+Build a clean, organized, and scalable engineering workspace that supports documentation, labs, scripts, and future EPMP tickets.
+
+---
+
+# 4. Key Concepts
+
+## Workspace
+
+A dedicated location where all engineering work is stored.
+
+## Standardization
+
+Every engineer follows the same folder structure.
+
+## Documentation
+
+Every implementation should be documented for future reference.
+
+## Version Control
+
+Track changes using Git.
+
+---
+
+# 5. Folder Structure
+
+```text
+EPMP
+│
+├──01-Infrastructure
+├──02-Linux
+├──03-Networking
+├──04-Storage
+├──05-Docker
+├──06-Kubernetes_Core
+├──07-Kubernetes_Advanced
+├──08-Helm
+├──09-Git
+├──10-GitOps
+├──11-ArgoCD
+├──12-CI-CD
+├──13-Observability
+├──14-Logging
+├──15-Security
+├──16-Automation
+├──17-SRE
+├──18-Integration
+│
+├──Documentation
+├──Lab_Files
+├──Resources
+├──Scripts
+├──Screenshots
+├──Templates
+└──99-Archive
+```
+
+---
+
+# 6. Hands-on Implementation
+
+Completed Tasks
+
+- Created EPMP workspace
+- Created engineering folders
+- Created README.md
+- Created CHANGELOG.md
+- Created VS Code workspace
+
+---
+
+# 7. Validation
+
+| Item | Status |
+|------|--------|
+| Workspace | ✅ |
+| Folder Structure | ✅ |
+| README.md | ✅ |
+| CHANGELOG.md | ✅ |
+| VS Code Workspace | ✅ |
+
+---
+
+# 8. Lessons Learned
+
+- Engineering begins with organization.
+- Standardization improves collaboration.
+- Documentation is part of engineering.
+- A clean workspace makes future maintenance easier.
+
+---
+
+# 9. Challenges
+
+No major issues encountered during workspace creation.
+
+---
+
+# 10. Future Improvements
+
+- Initialize Git repository.
+- Push the project to GitHub.
+- Continue with INF-002.
+
+---
+
+# 11. Technical Review
+
+## Result
+
+PASS ✅
+
+The engineering workspace is organized and ready for future development.
+
+---
+
+# 12. Ticket Closure
+
+Ticket ID : INF-001
+
+Status : Completed
+
+Documentation : Completed
+
+Validation : Passed
+
+Reviewed : Yes
+
+Next Ticket : INF-002 - Introduction to Infrastructure
